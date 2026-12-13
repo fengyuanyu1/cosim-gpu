@@ -14,3 +14,8 @@
 	path = third_party/rocm-systems
 	url = https://github.com/ROCm/rocm-systems.git
 	shallow = true
+[submodule "third_party/rocm-ernic"]
+	path = third_party/rocm-ernic
+	url = https://github.com/ROCm/rocm-ernic.git
+	branch = develop
+	shallow = true
