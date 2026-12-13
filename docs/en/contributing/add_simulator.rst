@@ -149,6 +149,9 @@ Maintain device identity and simulator bindings under
         checks:
           sources: []
           commands: []
+      templates:
+        <device-template>:
+          recipe: <category>/<device>/<simulator>
 
    - ``runtime.command`` renders a JSON string array with MiniJinja; see
      :ref:`ref-device-adapters` for template variables.
